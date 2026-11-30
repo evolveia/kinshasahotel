@@ -1,0 +1,6 @@
+{
+  "name": "Golden Tulip Kin-Oasis Kinshasa",
+  "description": "Site officiel et Conciergerie du Golden Tulip Kin-Oasis Kinshasa — Hôtellerie 5 étoiles, Suites, Gastronomie et Événements au cœur de Kinshasa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

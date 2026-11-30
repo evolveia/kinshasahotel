@@ -1,0 +1,178 @@
+@import "tailwindcss";
+@import "react-datepicker/dist/react-datepicker.css";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-obsidian: #142E46;
+  --color-charcoal: #0F2438;
+  --color-alabaster: #F6F4EF;
+  --color-gold: #C8A45D;
+  --color-gold-hover: #D9B978;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    max-width: 100%;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Cormorant Garamond", Georgia, serif;
+  }
+}
+
+@keyframes shimmer-sweep {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shimmer-placeholder {
+  background: linear-gradient(
+    110deg,
+    rgba(200, 164, 93, 0.08) 8%,
+    rgba(200, 164, 93, 0.2) 18%,
+    rgba(200, 164, 93, 0.08) 33%
+  );
+  background-size: 200% 100%;
+  animation: shimmer-sweep 1.8s linear infinite;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek scrollbar for concierge thread */
+.concierge-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.concierge-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.concierge-scroll::-webkit-scrollbar-thumb {
+  background: rgba(200, 164, 93, 0.3);
+}
+
+/* Bespoke Royal Navy (#142E46) & Champagne Gold (#C8A45D) styling for react-datepicker */
+.gt-datepicker-wrapper {
+  width: 100%;
+}
+
+.react-datepicker-popper {
+  z-index: 45 !important;
+}
+
+.react-datepicker.gt-calendar {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: #0F2438;
+  border: 1px solid rgba(200, 164, 93, 0.35);
+  border-radius: 2px;
+  color: #F6F4EF;
+  box-shadow: 0 24px 48px rgba(7, 18, 29, 0.55);
+  overflow: hidden;
+}
+
+.gt-calendar .react-datepicker__header {
+  background-color: #142E46;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 14px 12px 10px;
+}
+
+.gt-calendar .react-datepicker__current-month {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: #F6F4EF;
+  letter-spacing: 0.04em;
+  text-transform: capitalize;
+  margin-bottom: 6px;
+}
+
+.gt-calendar .react-datepicker__day-names {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 6px;
+}
+
+.gt-calendar .react-datepicker__day-name {
+  color: #C8A45D;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  width: 2.2rem;
+  line-height: 1.8rem;
+  margin: 0.1rem;
+}
+
+.gt-calendar .react-datepicker__navigation {
+  top: 14px;
+}
+
+.gt-calendar .react-datepicker__navigation-icon::before {
+  border-color: #C8A45D;
+  border-width: 1.5px 1.5px 0 0;
+}
+
+.gt-calendar .react-datepicker__month {
+  margin: 0.65rem;
+}
+
+.gt-calendar .react-datepicker__day {
+  color: rgba(246, 244, 239, 0.88);
+  width: 2.2rem;
+  line-height: 2.2rem;
+  margin: 0.1rem;
+  border-radius: 2px;
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.gt-calendar .react-datepicker__day:hover:not(.react-datepicker__day--disabled) {
+  background-color: rgba(200, 164, 93, 0.22);
+  color: #F6F4EF;
+}
+
+.gt-calendar .react-datepicker__day--selected,
+.gt-calendar .react-datepicker__day--range-start,
+.gt-calendar .react-datepicker__day--range-end {
+  background-color: #C8A45D !important;
+  color: #142E46 !important;
+  font-weight: 600;
+}
+
+.gt-calendar .react-datepicker__day--in-range:not(.react-datepicker__day--range-start):not(.react-datepicker__day--range-end),
+.gt-calendar .react-datepicker__day--in-selecting-range {
+  background-color: rgba(200, 164, 93, 0.2) !important;
+  color: #F6F4EF !important;
+}
+
+.gt-calendar .react-datepicker__day--keyboard-selected {
+  background-color: rgba(200, 164, 93, 0.3);
+  color: #F6F4EF;
+}
+
+.gt-calendar .react-datepicker__day--today {
+  border: 1px solid rgba(200, 164, 93, 0.55);
+}
+
+.gt-calendar .react-datepicker__day--disabled {
+  color: rgba(246, 244, 239, 0.22);
+  cursor: not-allowed;
+}
+
+.gt-calendar .react-datepicker__day--outside-month {
+  color: rgba(246, 244, 239, 0.28);
+}
+
+.react-datepicker-popper[data-placement^="bottom"] .react-datepicker__triangle,
+.react-datepicker-popper[data-placement^="top"] .react-datepicker__triangle {
+  display: none;
+}
