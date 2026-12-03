@@ -169,6 +169,14 @@ interface TranslationBundle {
     submitConcierge: string;
     confirmedBadge: string;
     whatsappMessageHeader: string;
+    fullNameLabel: string;
+    fullNamePlaceholder: string;
+    fullNameError: string;
+    emailLabel: string;
+    emailPlaceholder: string;
+    emailError: string;
+    summaryTitle: string;
+    sendNowWhatsapp: string;
   };
   gallery: {
     eyebrow: string;
@@ -545,8 +553,16 @@ export const TRANSLATIONS: Record<Language, TranslationBundle> = {
       nightPlural: 'nuits',
       submitWhatsapp: 'Confirmer via WhatsApp',
       submitConcierge: 'Finaliser avec le Concierge',
-      confirmedBadge: 'Demande prête pour confirmation',
-      whatsappMessageHeader: 'Bonjour Golden Tulip Kin-Oasis Kinshasa, je souhaite réserver un séjour :',
+      confirmedBadge: 'Récapitulatif prêt pour envoi au service hôtelier',
+      whatsappMessageHeader: 'Bonjour Golden Tulip Kin-Oasis Kinshasa, voici ma demande de réservation :',
+      fullNameLabel: 'Nom complet',
+      fullNamePlaceholder: 'Ex. Jean-Marc Kabongo',
+      fullNameError: 'Veuillez saisir votre nom complet (minimum 2 caractères).',
+      emailLabel: 'Adresse e-mail',
+      emailPlaceholder: 'Ex. nom@domaine.com',
+      emailError: 'Veuillez saisir une adresse e-mail valide.',
+      summaryTitle: 'Récapitulatif Organisé de Votre Réservation',
+      sendNowWhatsapp: 'Envoyer au WhatsApp de l’Hôtel',
     },
     gallery: {
       eyebrow: 'Galerie Architecturale · Vues & Ambiances',
@@ -1003,8 +1019,16 @@ export const TRANSLATIONS: Record<Language, TranslationBundle> = {
       nightPlural: 'nights',
       submitWhatsapp: 'Confirm via WhatsApp',
       submitConcierge: 'Continue with Concierge',
-      confirmedBadge: 'Ready for direct confirmation',
-      whatsappMessageHeader: 'Hello Golden Tulip Kin-Oasis Kinshasa, I would like to book a stay:',
+      confirmedBadge: 'Organized summary ready to send to the hotel desk',
+      whatsappMessageHeader: 'Hello Golden Tulip Kin-Oasis Kinshasa, here is my reservation request:',
+      fullNameLabel: 'Full Name',
+      fullNamePlaceholder: 'e.g. Jean-Marc Kabongo',
+      fullNameError: 'Please enter your full name (at least 2 characters).',
+      emailLabel: 'Email Address',
+      emailPlaceholder: 'e.g. name@domain.com',
+      emailError: 'Please enter a valid email address.',
+      summaryTitle: 'Organized Reservation Summary',
+      sendNowWhatsapp: 'Send to Hotel WhatsApp',
     },
     gallery: {
       eyebrow: 'Architectural Gallery · Spaces & Moods',
